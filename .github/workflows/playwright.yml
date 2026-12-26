@@ -218,7 +218,7 @@ jobs:
   # ── Separate job: block merge when using a CS3D branch ─────────────
   cs3d-branch-merge-guard:
     name: 'CS3D Branch Merge Guard'
-    runs-on: ubuntu-latest
+    runs-on: ci-lab
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@df4cb1c069e1874edd31b4311f1884172cec0e10 # v6.0.3
