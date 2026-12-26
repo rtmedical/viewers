@@ -14,7 +14,7 @@ concurrency:
 jobs:
   build-and-test:
     timeout-minutes: 60
-    runs-on: ubuntu-latest
+    runs-on: ci-lab
     permissions:
       contents: read
 
